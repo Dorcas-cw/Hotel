@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sunshine Hotel & Resort</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sunshine Hotel & Resort</h1>
+    <p>Comfort, Luxury and Relaxation</p>
+    <nav>
+      <a href="#rooms">Rooms</a>
+      <a href="#rates">Rates</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#booking">Book Now</a>
+    </nav>
+  </header>
+
+  <section id="rooms">
+    <h2>Our Rooms Gallery</h2>
+    <div class="slider">
+        <img id="slideImage" src="https:https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80
+      <br>
+      <button onclick="prevImage()">Previous</button>
+      <button onclick="nextImage()">Next</button>
+      <p id="roomName">Deluxe Room</p>
+    </div>
+    <div class="gallery">
+      <div class="card"><h3>Single Room</h3><p>1 Bed, WiFi, TV</p></div>
+      <div class="card"><h3>Double Room</h3><p>2 Beds, WiFi, TV, Balcony</p></div>
+      <div class="card"><h3>Suite</h3><p>King Bed, Jacuzzi, Sea View</p></div>
+    </div>
+  </section>
+
+  <section id="rates">
+    <h2>Room Rates</h2>
+    <table>
+      <tr><th>Room Type</th><th>Price Per Night (KSh)</th><th>Capacity</th></tr>
+      <tr><td>Single Room</td><td>5,000</td><td>1 Person</td></tr>
+      <tr><td>Double Room</td><td>8,000</td><td>2 People</td></tr>
+      <tr><td>Suite</td><td>15,000</td><td>4 People</td></tr>
+    </table>
+  </section>
+
+  <section id="amenities">
+    <h2>Amenities</h2>
+    <ul>
+      <li>Free WiFi</li>
+      <li>Swimming Pool</li>
+      <li>Restaurant & Bar</li>
+      <li>Gym & Spa</li>
+      <li>Free Parking</li>
+    </ul>
+  </section>
+
+  <section id="booking">
+    <h2>Book Your Stay</h2>
+    <form id="bookingForm">
+      <label>Your Name:</label><br>
+      <input type="text" id="name" required><br><br>
+      <label>Room Type:</label><br>
+      <select id="roomType">
+        <option value="5000">Single Room - KSh 5,000</option>
+        <option value="8000">Double Room - KSh 8,000</option>
+        <option value="15000">Suite - KSh 15,000</option>
+      </select><br><br>
+      <label>Check-in Date:</label><br>
+      <input type="date" id="checkIn" required><br><br>
+      <label>Check-out Date:</label><br>
+      <input type="date" id="checkOut" required><br><br>
+      <button type="submit">Calculate Total Cost</button>
+    </form>
+    <h3 id="result"></h3>
+    <p id="error" style="color:red;"></p>
+  </section>
+
+  <footer><p>&copy; 2026 Sunshine Hotel & Resort</p></footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+body { font-family: Arial; margin: 0; background: #f9f7f9; text-align: center; }
+header { background: #4a6048; color: rgb(6, 6, 6); padding: 20px; }
+nav a { color: white; margin: 10px; text-decoration: none; font-weight: bold; }
+section { background: rgb(108, 116, 114); margin: 20px; padding: 20px; border-radius: 10px; }
+.slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin: auto;
+}
+
+.slider img {
+  width: 80%;
+  max-width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.arrow-btn {
+  width: auto;        /* Overrides the 250px width on line 16 */
+  padding: 10px 15px;
+  font-size: 20px;
+}
+
+.gallery { display: flex; justify-content: center; gap: 15px; margin-top: 20px; }
+.card { border: 1px solid #ddd; padding: 15px; border-radius: 10px; width: 180px; }
+table { width: 80%; margin: auto; border-collapse: collapse; }
+table, th, td { border: 1px solid #ddd; padding: 10px; }
+th { background: #b8860b; color: white; }
+input, select, button { padding: 10px; margin: 5px; width: 250px; }
+button { background: #b8860b; color: white; border: none; cursor: pointer; }
+button:hover { background: #8b6508; }
